@@ -31,7 +31,9 @@ dependencies = ["pyqlib>=0.9.6", "mcp>=2.3,<3"]
 dev = ["pytest"]
 
 [project.urls]
-Homepage = "https://github.com/randyy179/qlib-sync"
+Homepage = "https://randyy179.github.io/qlib-sync/"
+Repository = "https://github.com/randyy179/qlib-sync"
+Documentation = "https://github.com/randyy179/qlib-sync#readme"
 Issues = "https://github.com/randyy179/qlib-sync/issues"
 Changelog = "https://github.com/randyy179/qlib-sync/releases"
 

@@ -3,6 +3,7 @@
   "name": "io.github.randyy179/qlib-sync",
   "title": "qlib-sync: China A-share data",
   "description": "Install, update, and read a local Qlib China A-share daily dataset, with checksums and rollback.",
+  "websiteUrl": "https://randyy179.github.io/qlib-sync/",
   "repository": {
     "url": "https://github.com/randyy179/qlib-sync",
     "source": "github"
